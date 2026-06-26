@@ -1,0 +1,50 @@
+[
+  {
+    "id": "23eb704e-cd51-4a44-91e0-7f790d8bc790",
+    "userId": "e0daabea-8b55-492f-86ca-853c3ce1bf3c",
+    "title": "My First Task",
+    "description": "Testing the API",
+    "completed": false,
+    "createdAt": "2026-06-26T19:27:06.570Z"
+  },
+  {
+    "id": "23919447-a49c-4b90-8023-cbe443f81545",
+    "userId": "14539100-56b0-4ef5-8552-61389f52d24a",
+    "title": "Buy groceries",
+    "description": "Milk, bread, eggs",
+    "completed": false,
+    "createdAt": "2026-06-26T19:30:27.177Z"
+  },
+  {
+    "id": "e6251a41-c005-452b-ab43-d0f3d39b2fbf",
+    "userId": "edf3d525-ac1b-44fc-bf01-83b148ce72be",
+    "title": "do homework",
+    "description": "do homework DMP and ETDM",
+    "completed": true,
+    "createdAt": "2026-06-26T19:31:53.459Z"
+  },
+  {
+    "id": "c66160c8-1461-4593-98e2-3cc4267c1ebc",
+    "userId": "edf3d525-ac1b-44fc-bf01-83b148ce72be",
+    "title": "buy groceries from lidl",
+    "description": "bisssimo cake",
+    "completed": true,
+    "createdAt": "2026-06-26T19:32:17.386Z"
+  },
+  {
+    "id": "4a756033-fc74-4b90-93f1-972a9ab0e064",
+    "userId": "ea4a9664-3bd6-4a36-a1d4-b27239ed4d80",
+    "title": "buy gift",
+    "description": "gift 2",
+    "completed": false,
+    "createdAt": "2026-06-26T19:36:54.060Z"
+  },
+  {
+    "id": "c7652850-f889-42ca-aa8b-054a31d314e1",
+    "userId": "bdd47fc1-2390-4c93-9d36-b50d4add01b5",
+    "title": "buy car",
+    "description": "car",
+    "completed": true,
+    "createdAt": "2026-06-26T19:37:19.509Z"
+  }
+]
